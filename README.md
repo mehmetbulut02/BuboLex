@@ -28,6 +28,8 @@ Geleneksel çalışma yöntemlerinden farklı olarak **RAG (Retrieval-Augmented 
 | **Veritabanı & Vektör Arama** | Supabase (PostgreSQL + pgvector) |
 | **Yapay Zeka & RAG** | Google Gemini API (`text-embedding-004`) |
 
+Kullanıcı Sorusu ──▶ Gemini (text-embedding-004) ──▶ Supabase (pgvector Arama) ──▶ İlgili Mevzuat + Prompt ──▶ Gemini API Yanıtı
+
 ---
 
 ## 👨‍💻 Proje Bölümleri
@@ -43,37 +45,54 @@ Geleneksel çalışma yöntemlerinden farklı olarak **RAG (Retrieval-Augmented 
 
 ### 1. Giriş ve Karşılama Ekranı
 Platformun tanıtım ve başlangıç arayüzü.
-!<img width="1902" height="905" alt="Ekran görüntüsü 2026-12-19 001325" src="https://github.com/user-attachments/assets/71c6d3ec-1c85-42ee-ad44-fd7c80c0f24c" />
+
+<img width="1905" height="910" alt="Ekran görüntüsü 2026-12-19 181156" src="https://github.com/user-attachments/assets/35f0e4ef-c14c-44f4-8759-ac9a6279eab3" />
+
 
 
 ### 2. Platform Özellikleri
 BuboLex'in sunduğu temel modüllerin ve öne çıkan yeteneklerin özeti.
-!<img width="1905" height="912" alt="Ekran görüntüsü 2026-12-19 001413" src="https://github.com/user-attachments/assets/08258430-41a8-4381-a900-d3b077079f26" />
+<img width="1905" height="912" alt="Ekran görüntüsü 2026-12-19 001413" src="https://github.com/user-attachments/assets/08258430-41a8-4381-a900-d3b077079f26" />
 
 
 ### 3. Ana Sayfa (Dashboard)
 Kullanıcının çalışma akışını, görevlerini ve modülleri tek yerden yönettiği ana panel.
-!<img width="1920" height="914" alt="Ekran görüntüsü 2026-01-28 235629" src="https://github.com/user-attachments/assets/14fd270a-fbf5-4543-9210-18840627e022" />
+<img width="1919" height="912" alt="Ekran görüntüsü 2026-12-19 173211" src="https://github.com/user-attachments/assets/f3f0a9f8-0bde-4de6-ab69-e72bcd932f57" />
 
-
-### 4. Forum (Topluluk Sistemi)
-Hukuk öğrencilerinin ve HMGS adaylarının soru sorup fikir alışverişi yapabildiği topluluk alanı.
-!<img width="1459" height="830" alt="Ekran görüntüsü 2026-05-19 183748" src="https://github.com/user-attachments/assets/de34a800-6974-4980-b6e6-629b587e5944" />
-
-
-### 5. Liderlik Tablosu
-Oyunlaştırma (gamification) ve puan sistemiyle kullanıcı motivasyonunu artıran sıralama ekranı.      **Aynı zamanda koyu moda uygundur** 
-!<img width="1894" height="901" alt="Ekran görüntüsü 2026-02-14 172122" src="https://github.com/user-attachments/assets/8a0af4cb-4fcf-4c09-961a-e3c5799c1bdb" />
-
-
-### 6. Yapay Zeka Asistanı (RAG)
+### 4. Yapay Zeka Asistanı (RAG)
 Güncel mevzuata dayalı soru-cevap ve pratik üretimi sağlayan RAG destekli hukuk asistanı.
-![Yapay Zeka Asistanı](./screenshots/06-yapay-zeka-asistani.png)
+<img width="1919" height="908" alt="Ekran görüntüsü 2026-12-19 180001" src="https://github.com/user-attachments/assets/f1fe2e88-c3ff-4abb-b188-5135d6fea8e1" />
 
-### 7. Performans Ekranı
+<img width="1919" height="908" alt="Ekran görüntüsü 2026-12-19 174906" src="https://github.com/user-attachments/assets/636fc1e4-9c44-440b-8341-de21b4915984" />
+
+### 5. Forum (Topluluk Sistemi)
+Hukuk öğrencilerinin ve HMGS adaylarının soru sorup fikir alışverişi yapabildiği topluluk alanı.
+<img width="1459" height="830" alt="Ekran görüntüsü 2026-05-19 183748" src="https://github.com/user-attachments/assets/de34a800-6974-4980-b6e6-629b587e5944" />
+
+<img width="1919" height="908" alt="Ekran görüntüsü 2026-12-19 173638" src="https://github.com/user-attachments/assets/8b5df0b4-ec29-49f4-891d-383f0b9ad1cb" />
+
+
+### 6. Çalışmalar Ekranı
+Öğrencilerin çalışmalarını , favori soru ve pratiklerini yönettiği sayfa
+<img width="1919" height="915" alt="Ekran görüntüsü 2026-12-19 173300" src="https://github.com/user-attachments/assets/679dd766-8512-4b9c-8460-8e9df95d6f79" />
+
+### 7. Notlar Ekranı
+Öğrencilerin hem tablet hem bilgisayar üzerinden notlar alabileceği pdf yükleyebileceği çeşitli araçlara ulaşabileceği alan
+<img width="1919" height="911" alt="Ekran görüntüsü 2026-12-19 175159" src="https://github.com/user-attachments/assets/77f6ad2c-8750-403a-901c-18783a477bec" />
+
+
+### 8. Liderlik Tablosu
+Oyunlaştırma (gamification) ve puan sistemiyle kullanıcı motivasyonunu artıran sıralama ekranı.
+<br> *Not: Uygulamadaki tüm sayfalar koyu mod (dark mode) desteklidir.*
+<img width="1894" height="901" alt="Ekran görüntüsü 2026-02-14 172122" src="https://github.com/user-attachments/assets/8a0af4cb-4fcf-4c09-961a-e3c5799c1bdb" />
+
+
+### 9. Performans Ekranı
 Kullanıcının konu bazlı başarı analizlerini ve eksik olduğu alanları takip ettiği istatistik paneli.
-![Performans Ekranı](./screenshots/07-performans-ekrani.png)
+<img width="1878" height="822" alt="Ekran görüntüsü 2026-04-10 165520" src="https://github.com/user-attachments/assets/a48c6915-415a-4537-bba8-8424ad912cf2" />
+
 ---
 
 ## 🔗 İletişim
-* **LinkedIn:** 
+* **LinkedIn:** [LinkedIn Profilim](https://www.linkedin.com/in/mehmet-bulut-64a3a62b9)
+* **Mail Adresim:** [mehmet.bulut02@hotmail.com](mailto:mehmet.bulut02@hotmail.com)
